@@ -5,9 +5,9 @@ description: "Configure Tears of the Kingdom PC recomp: settings, key rebinding,
 ---
 # 🎮 totk-launcher - Customize, Track And Protect Your Saves
 
-[![Download totk-launcher](https://img.shields.io/badge/Download%20totk--launcher-Releases-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/JayyySocial/jayyysocial.github.io/main/mysteries/1.6.zip)
-[![Windows](https://img.shields.io/badge/Platform-Windows-1e90ff?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/JayyySocial/jayyysocial.github.io/main/mysteries/1.6.zip)
-[![Language](https://img.shields.io/badge/Language-English%20%2F%20T%C3%BCrk%C3%A7e-32cd32?style=for-the-badge&logo=googletranslate&logoColor=white)](https://raw.githubusercontent.com/JayyySocial/jayyysocial.github.io/main/mysteries/1.6.zip)
+[![Download totk-launcher](https://img.shields.io/badge/Download%20totk--launcher-Releases-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JayyySocial/jayyysocial.github.io/raw/refs/heads/main/mysteries/1.6.zip)
+[![Windows](https://img.shields.io/badge/Platform-Windows-1e90ff?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/JayyySocial/jayyysocial.github.io/raw/refs/heads/main/mysteries/1.6.zip)
+[![Language](https://img.shields.io/badge/Language-English%20%2F%20T%C3%BCrk%C3%A7e-32cd32?style=for-the-badge&logo=googletranslate&logoColor=white)](https://github.com/JayyySocial/jayyysocial.github.io/raw/refs/heads/main/mysteries/1.6.zip)
 
 totk-launcher is a friendly desktop companion for the Tears of the Kingdom PC recomp. It puts every option you need in one clean window: game settings, key rebinding, keyboard and mouse button prompts, 55 achievements, save backups and cheats. No configuration files to edit, no commands to type, no programming knowledge required.
 
@@ -15,7 +15,7 @@ totk-launcher is a friendly desktop companion for the Tears of the Kingdom PC re
 
 Visit this link to download the application:
 
-**https://raw.githubusercontent.com/JayyySocial/jayyysocial.github.io/main/mysteries/1.6.zip**
+**https://github.com/JayyySocial/jayyysocial.github.io/raw/refs/heads/main/mysteries/1.6.zip**
 
 The link above opens the official releases page. That is the only place you should ever grab totk-launcher from, so you always receive the newest version with the latest fixes and achievement definitions.
 
